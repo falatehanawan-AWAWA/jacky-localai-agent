@@ -1,0 +1,19 @@
+# Local data
+*.db
+*.sqlite
+jacky_clean
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+*.txt
+!requirements.txt
+
+# Models
+*.gguf
+*.bin
