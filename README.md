@@ -41,3 +41,5 @@ This is a prototype.
 - [ ] Retrieval-augmented generation (RAG) over local documents in `knowledge_base/`
 - [ ] Expose tools to the model (e.g. via an MCP server)
 - [ ] Package with Docker for one-command setup
+
+English system prompt, jacky Modelfile, longer timeout
