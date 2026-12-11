@@ -10,8 +10,10 @@ from state_engine import StateEngine
 
 # Ollama endpoint and model
 OLLAMA_URL = "http://localhost:11434/api/chat"
-MODEL_NAME = "qwen2.5:7b"
-HISTORY_LIMIT = 6  # how many past messages are sent back as context
+MODEL_NAME = "jacky"
+HISTORY_LIMIT = 5  # how many past messages are sent back as context
+REQUEST_TIMEOUT = 200
+KEEP_LIVE = "20m"
 
 # Strict factual rules, added on top of the personality prompt
 FACT_RULES = (
@@ -124,7 +126,7 @@ class JackyApp:
     }
 
     try:
-      response = requests.post(OLLAMA_URL, json=payload, timeout=60)
+      response = requests.post(OLLAMA_URL, json=payload, timeout=180)
 
       if response.status_code == 200:
         reply = response.json().get("message", {}).get("content", "").strip()
