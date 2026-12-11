@@ -30,6 +30,11 @@ personality.json  # Editable personality profile
    ```
    python gui_app.py
    ```
+   Create the model before running:
+```
+ollama pull phi3
+ollama create jacky -f Modelfile
+```
 
 ## Status and known limitations
 This is a prototype.
